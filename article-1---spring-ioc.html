@@ -678,13 +678,13 @@
 
 
 
-<h1 id="2-article-1-spring-ioc">2. <span style="color: #365f91"><strong>Article 1 - Spring IoC</strong></span></h1>
+<h1 id="2-article-1-spring-ioc">2. <span style="color: #365f91">Article 1 - Spring IoC</span></h1>
 <p><strong>Objectives of this document</strong>:</p>
 <ul>
 <li>to explore the configuration and integration possibilities of the Spring framework (http://www.springframework.org)</li>
 <li>define and use the concept of IoC (Inversion of Control), also known as Dependency Injection</li>
 </ul>
-<h2 id="21-configuring-a-3-tier-application-with-spring">2.1. <span style="color: #4f81bd"><strong>Configuring a 3-tier application with Spring</strong></span></h2>
+<h2 id="21-configuring-a-3-tier-application-with-spring">2.1. <span style="color: #4f81bd">Configuring a 3-tier application with Spring</span></h2>
 <p>Consider a classic 3-tier application:</p>
 <table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top;"><img src="images/10000000000006EA0000010B3D100DAD.png" style="display:inline-block; margin:4px;width:17.997cm;height:2.715cm;" class="odt-zoomable" data-zoom-src="images/10000000000006EA0000010B3D100DAD.png" /></td></tr></table>
 
@@ -959,7 +959,7 @@
   </li>
 </ul>
 
-<h2 id="22-dependency-injection-and-inversion-of-control">2.2. <span style="color: #4f81bd"><strong>Dependency Injection and Inversion of Control</strong></span></h2>
+<h2 id="22-dependency-injection-and-inversion-of-control">2.2. <span style="color: #4f81bd">Dependency Injection and Inversion of Control</span></h2>
 <p>Let’s now introduce the concept <strong>of</strong> Dependency Injection used by Spring to configure applications. The term <strong>Inversion of</strong> Control (IoC) is also used. Consider the construction of the [ArticlesManagerWithDataBase] singleton in the business layer of our application:</p>
 <table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top;"><img src="images/10000000000005AA0000011FE2C73955.png" style="display:inline-block; margin:4px;width:17.997cm;height:3.561cm;" class="odt-zoomable" data-zoom-src="images/10000000000005AA0000011FE2C73955.png" /></td></tr></table>
 
@@ -1205,8 +1205,8 @@
 <a id="__codelineno-23-3" name="__codelineno-23-3" href="#__codelineno-23-3"></a>    &lt;/bean&gt;
 </code></pre></div>
 <p>The [ArticlesManagerWithDataBase] bean will work with this new data access class without even knowing it.</p>
-<h2 id="23-spring-ioc-in-practice">2.3. <span style="color: #4f81bd"><strong>Spring IoC in Practice</strong></span></h2>
-<h3 id="231-example-1">2.3.1. <span style="color: #4f81bd"><strong>Example 1</strong></span></h3>
+<h2 id="23-spring-ioc-in-practice">2.3. <span style="color: #4f81bd">Spring IoC in Practice</span></h2>
+<h3 id="231-example-1">2.3.1. <span style="color: #4f81bd">Example 1</span></h3>
 <p>Consider the following class:</p>
 <div class="highlight"><table class="highlighttable"><tr><td class="linenos"><div class="linenodiv"><pre><span></span><span class="normal"><a href="#__codelineno-24-1"> 1</a></span>
 <span class="normal"><a href="#__codelineno-24-2"> 2</a></span>
@@ -1782,7 +1782,7 @@
   <li>line 10: the bean [car1] has been created. Its [init] method is then executed.
   </li>
   <li>line 11: the [test2] method displays the value of the [car1] bean
-### 2.3.3. <span style="color: #4f81bd">**Example 3**</span>
+### 2.3.3. <span style="color: #4f81bd">Example 3</span>
 
   </li>
 </ol>
@@ -1976,7 +1976,7 @@
 </ul>
 
 <h2 id="24-spring-for-configuring-three-tier-web-applications">2.4. <span style="color: #4f81bd"><strong>Spring for configuring three-tier web applications</strong></span></h2>
-<h3 id="241-general-application-architecture">2.4.1. <span style="color: #4f81bd"><strong>General application architecture</strong></span></h3>
+<h3 id="241-general-application-architecture">2.4.1. <span style="color: #4f81bd">General application architecture</span></h3>
 <p>We want to build a 3-tier application with the following structure:</p>
 <table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top;"><img src="images/10000000000006400000010355E55B59.png" style="display:inline-block; margin:4px;width:17.997cm;height:2.912cm;" class="odt-zoomable" data-zoom-src="images/10000000000006400000010355E55B59.png" /></td></tr></table>
 
@@ -2003,7 +2003,7 @@
   <li>Write two classes, <b>Dao1Impl1 </b>and <b>Dao1Impl2, </b>that implement the <b>IDao1</b> interface. The <b>Dao1Impl1</b>.<b>doSomethingInDaoLayer </b>method will return a+b, and the <b>Dao1Impl2</b>.<b>doSomethingInDaoLayer </b>method will return a-b.
   </li>
   <li>Write a JUnit test class to test the two previous classes
-### 2.4.3. <span style="color: #4f81bd">**The business layer**</span>
+### 2.4.3. <span style="color: #4f81bd">The business layer</span>
 
   </li>
 </ul>
@@ -2022,7 +2022,7 @@
   </li>
 </ul>
 
-<h3 id="244-the-user-interface-layer">2.4.4. <span style="color: #4f81bd"><strong>The user interface layer</strong></span></h3>
+<h3 id="244-the-user-interface-layer">2.4.4. <span style="color: #4f81bd">The user interface layer</span></h3>
 <p>The user interface layer will implement the following interface:</p>
 <div class="highlight"><pre><span></span><code><a id="__codelineno-42-1" name="__codelineno-42-1" href="#__codelineno-42-1"></a><span class="kn">package</span><span class="w"> </span><span class="nn">istia.st.demo.control</span><span class="p">;</span>
 <a id="__codelineno-42-2" name="__codelineno-42-2" href="#__codelineno-42-2"></a>
@@ -2034,7 +2034,7 @@
   <li>Write two classes, <b>Control1Impl1 </b>and <b>Control1Impl2, </b>that implement the <b>IControl1</b> interface. These classes will have a constructor that takes a parameter of type <b>IDomain1</b>. The <b>Control1Impl1.doSomethingInControlLayer </b>method will increment a and b by one, then pass these two parameters to the <b>doSomethingInDomainLayer</b> method of the received <b>IDomain1</b> object. The <b>Control1Impl2.doSomethingInControlLayer </b>method, on the other hand, will decrement a and b by one before doing the same thing.
   </li>
   <li>Write a JUnit test class to test the two previous classes
-### 2.4.5. <span style="color: #4f81bd">**Integration with Spring**</span>
+### 2.4.5. <span style="color: #4f81bd">Integration with Spring</span>
 
   </li>
 </ul>
@@ -2045,16 +2045,16 @@
   <li>Write a JUnit test class using different Spring configurations to highlight the flexibility of the application
   </li>
   <li>Write a standalone application (main method) that passes two parameters to the <b>IControl1</b> interface and displays the result returned by the interface.
-### 2.4.6. <span style="color: #4f81bd">**A solution**</span>
+### 2.4.6. <span style="color: #4f81bd">A solution</span>
 
-#### 2.4.6.1. <span style="color: #4f81bd">**The Eclipse project**</span>
+#### 2.4.6.1. <span style="color: #4f81bd">The Eclipse project</span>
 
   </li>
 </ul>
 
 <p><img src="images/10000000000000D8000001AD27411C6F.png" style="width:5.713cm;height:11.347cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/10000000000000D8000001AD27411C6F.png" /></p>
 <p>The archives in the [lib] folder have been added to the project&#x27;s [ClassPath].</p>
-<h4 id="2462-the-istiastdemodao-package">2.4.6.2. <span style="color: #4f81bd"><strong>The [istia.st.demo.dao] package</strong></span></h4>
+<h4 id="2462-the-istiastdemodao-package">2.4.6.2. <span style="color: #4f81bd">The [istia.st.demo.dao] package</span></h4>
 <p>The interface:</p>
 <div class="highlight"><table class="highlighttable"><tr><td class="linenos"><div class="linenodiv"><pre><span></span><span class="normal"><a href="#__codelineno-43-1">1</a></span>
 <span class="normal"><a href="#__codelineno-43-2">2</a></span>
@@ -2130,7 +2130,7 @@
 <a id="__codelineno-45-12" name="__codelineno-45-12"></a><span class="w">  </span><span class="p">}</span>
 <a id="__codelineno-45-13" name="__codelineno-45-13"></a><span class="p">}</span>
 </code></pre></div></td></tr></table></div>
-<h4 id="2463-the-istiastdemodomain-package">2.4.6.3. <span style="color: #4f81bd"><strong>The [istia.st.demo.domain] package</strong></span></h4>
+<h4 id="2463-the-istiastdemodomain-package">2.4.6.3. <span style="color: #4f81bd">The [istia.st.demo.domain] package</span></h4>
 <p>The interface:</p>
 <div class="highlight"><table class="highlighttable"><tr><td class="linenos"><div class="linenodiv"><pre><span></span><span class="normal"><a href="#__codelineno-46-1"> 1</a></span>
 <span class="normal"><a href="#__codelineno-46-2"> 2</a></span>
@@ -2272,7 +2272,7 @@
 <a id="__codelineno-48-28" name="__codelineno-48-28"></a><span class="w">  </span><span class="p">}</span>
 <a id="__codelineno-48-29" name="__codelineno-48-29"></a><span class="p">}</span>
 </code></pre></div></td></tr></table></div>
-<h4 id="2464-the-package-istiastdemocontrol">2.4.6.4. <span style="color: #4f81bd"><strong>The package [istia.st.demo.control]</strong></span></h4>
+<h4 id="2464-the-package-istiastdemocontrol">2.4.6.4. <span style="color: #4f81bd">The package [istia.st.demo.control]</span></h4>
 <p>The interface</p>
 <div class="highlight"><table class="highlighttable"><tr><td class="linenos"><div class="linenodiv"><pre><span></span><span class="normal"><a href="#__codelineno-49-1">1</a></span>
 <span class="normal"><a href="#__codelineno-49-2">2</a></span>
@@ -2412,7 +2412,7 @@
 <a id="__codelineno-51-29" name="__codelineno-51-29"></a>
 <a id="__codelineno-51-30" name="__codelineno-51-30"></a><span class="p">}</span>
 </code></pre></div></td></tr></table></div>
-<h4 id="2465-spring-configuration-files">2.4.6.5. <span style="color: #4f81bd"><strong>[Spring] Configuration Files</strong></span></h4>
+<h4 id="2465-spring-configuration-files">2.4.6.5. <span style="color: #4f81bd">[Spring] Configuration Files</span></h4>
 <p>A first [springMainTest1.xml]:</p>
 <div class="highlight"><table class="highlighttable"><tr><td class="linenos"><div class="linenodiv"><pre><span></span><span class="normal"><a href="#__codelineno-52-1"> 1</a></span>
 <span class="normal"><a href="#__codelineno-52-2"> 2</a></span>
@@ -2697,7 +2697,7 @@
 <a id="__codelineno-58-28" name="__codelineno-58-28"></a><span class="w">  </span><span class="p">}</span>
 <a id="__codelineno-58-29" name="__codelineno-58-29"></a><span class="p">}</span>
 </code></pre></div></td></tr></table></div>
-<h2 id="25-conclusion">2.5. <span style="color: #4f81bd"><strong>Conclusion</strong></span></h2>
+<h2 id="25-conclusion">2.5. <span style="color: #4f81bd">Conclusion</span></h2>
 <p>The Spring framework offers true flexibility in both application architecture and configuration. We used the IoC concept, one of Spring’s two pillars. The other pillar is AOP (Aspect-Oriented Programming), which we did not cover. It allows you to add “behavior” to a class method through configuration without modifying the method’s code. In simple terms, AOP allows you to filter calls to certain methods:</p>
 <table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top;"><img src="images/10000000000003F2000000C77329320D.png" style="display:inline-block; margin:4px;width:13.361cm;height:2.633cm;" class="odt-zoomable" data-zoom-src="images/10000000000003F2000000C77329320D.png" /></td></tr></table>
 
