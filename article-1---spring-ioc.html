@@ -445,6 +445,17 @@
   
 </li>
         
+          <li class="md-nav__item">
+  <a href="#233-example-3" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2.3.3. Example 3
+      
+    </span>
+  </a>
+  
+</li>
+        
       </ul>
     </nav>
   
@@ -485,6 +496,17 @@
 </li>
         
           <li class="md-nav__item">
+  <a href="#243-the-business-layer" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2.4.3. The business layer
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
   <a href="#244-the-user-interface-layer" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -493,8 +515,41 @@
     </span>
   </a>
   
-    <nav class="md-nav" aria-label="2.4.4. The user interface layer">
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#245-integration-with-spring" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2.4.5. Integration with Spring
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#246-a-solution" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2.4.6. A solution
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="2.4.6. A solution">
       <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#2461-the-eclipse-project" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2.4.6.1. The Eclipse project
+      
+    </span>
+  </a>
+  
+</li>
         
           <li class="md-nav__item">
   <a href="#2462-the-istiastdemodao-package" class="md-nav__link">
@@ -1782,11 +1837,9 @@
   <li>line 10: the bean [car1] has been created. Its [init] method is then executed.
   </li>
   <li>line 11: the [test2] method displays the value of the [car1] bean
-### 2.3.3. <span style="color: #4f81bd">Example 3</span>
-
   </li>
 </ol>
-
+<h3 id="233-example-3">2.3.3. <span style="color: #4f81bd">Example 3</span></h3>
 <p>We introduce the following new class [PersonGroup]:</p>
 <div class="highlight"><table class="highlighttable"><tr><td class="linenos"><div class="linenodiv"><pre><span></span><span class="normal"><a href="#__codelineno-36-1"> 1</a></span>
 <span class="normal"><a href="#__codelineno-36-2"> 2</a></span>
@@ -2003,11 +2056,9 @@
   <li>Write two classes, <b>Dao1Impl1 </b>and <b>Dao1Impl2, </b>that implement the <b>IDao1</b> interface. The <b>Dao1Impl1</b>.<b>doSomethingInDaoLayer </b>method will return a+b, and the <b>Dao1Impl2</b>.<b>doSomethingInDaoLayer </b>method will return a-b.
   </li>
   <li>Write a JUnit test class to test the two previous classes
-### 2.4.3. <span style="color: #4f81bd">The business layer</span>
-
   </li>
 </ul>
-
+<h3 id="243-the-business-layer">2.4.3. <span style="color: #4f81bd">The business layer</span></h3>
 <p>The business layer will implement the following interface:</p>
 <div class="highlight"><pre><span></span><code><a id="__codelineno-41-1" name="__codelineno-41-1" href="#__codelineno-41-1"></a><span class="kn">package</span><span class="w"> </span><span class="nn">istia.st.demo.domain</span><span class="p">;</span>
 <a id="__codelineno-41-2" name="__codelineno-41-2" href="#__codelineno-41-2"></a>
@@ -2034,24 +2085,19 @@
   <li>Write two classes, <b>Control1Impl1 </b>and <b>Control1Impl2, </b>that implement the <b>IControl1</b> interface. These classes will have a constructor that takes a parameter of type <b>IDomain1</b>. The <b>Control1Impl1.doSomethingInControlLayer </b>method will increment a and b by one, then pass these two parameters to the <b>doSomethingInDomainLayer</b> method of the received <b>IDomain1</b> object. The <b>Control1Impl2.doSomethingInControlLayer </b>method, on the other hand, will decrement a and b by one before doing the same thing.
   </li>
   <li>Write a JUnit test class to test the two previous classes
-### 2.4.5. <span style="color: #4f81bd">Integration with Spring</span>
-
   </li>
 </ul>
-
+<h3 id="245-integration-with-spring">2.4.5. <span style="color: #4f81bd">Integration with Spring</span></h3>
 <ul>
   <li>Write a Spring configuration file that will determine which classes each of the three previous layers should use
   </li>
   <li>Write a JUnit test class using different Spring configurations to highlight the flexibility of the application
   </li>
   <li>Write a standalone application (main method) that passes two parameters to the <b>IControl1</b> interface and displays the result returned by the interface.
-### 2.4.6. <span style="color: #4f81bd">A solution</span>
-
-#### 2.4.6.1. <span style="color: #4f81bd">The Eclipse project</span>
-
   </li>
 </ul>
-
+<h3 id="246-a-solution">2.4.6. <span style="color: #4f81bd">A solution</span></h3>
+<h4 id="2461-the-eclipse-project">2.4.6.1. <span style="color: #4f81bd">The Eclipse project</span></h4>
 <p><img src="images/10000000000000D8000001AD27411C6F.png" style="width:5.713cm;height:11.347cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/10000000000000D8000001AD27411C6F.png" /></p>
 <p>The archives in the [lib] folder have been added to the project&#x27;s [ClassPath].</p>
 <h4 id="2462-the-istiastdemodao-package">2.4.6.2. <span style="color: #4f81bd">The [istia.st.demo.dao] package</span></h4>
