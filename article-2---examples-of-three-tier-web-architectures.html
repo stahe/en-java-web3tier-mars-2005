@@ -3386,7 +3386,7 @@
 
 <h3 id="351-the-model">3.5.1. <span style="color: #4f81bd">The model</span></h3>
 <p>It was presented earlier. It consists of the Java archives [istia.st.articles.dao, istia.st.articles.domain, istia.st.articles.exception].</p>
-<h3 id="352-the-views">3.5.2. <span style="color: #4f81bd"><strong>The views</strong></span></h3>
+<h3 id="352-the-views">3.5.2. <span style="color: #4f81bd">The views</span></h3>
 <p>The views correspond to those presented at the beginning of this document:</p>
 <table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top;"><div markdown="block">
 <div class="highlight"><pre><span></span><code><a id="__codelineno-52-1" name="__codelineno-52-1" href="#__codelineno-52-1"></a>LIST
@@ -4191,7 +4191,7 @@
   <li>If errors occurred, the [init] method stops there. Otherwise, it creates an object of type [IArticlesDomain], which will be the business object that the controller uses for its needs. As explained in<a href="#ref81803720"><u><span style="color: #0563c1"> 3.5.6</span></u></a>, the controller will request the bean it needs from the Spring framework. This instantiation operation may result in various errors. If so, they will, once again, be stored in the controller’s [errors] field.
   </li>
 </ul>
-<h4 id="35102-doget-dopost-methods">3.5.10.2. <span style="color: #4f81bd"><strong>doGet, doPost Methods</strong></span></h4>
+<h4 id="35102-doget-dopost-methods">3.5.10.2. <span style="color: #4f81bd">doGet, doPost Methods</span></h4>
 <p>These two methods handle HTTP GET and POST requests from clients. They will be handled interchangeably. The [doPost] method may thus redirect to the [doGet] method or vice versa. The client request will be processed as follows:</p>
 <ul>
   <li>The [errors] field will be checked. If it is not empty, this means that errors occurred during application initialization and that the application cannot run. The [ERRORS] view will then be sent in response.
@@ -6225,7 +6225,7 @@
 <a id="__codelineno-142-9" name="__codelineno-142-9"></a><span class="p">&lt;/</span><span class="nt">html</span><span class="p">&gt;</span>
 </code></pre></div></td></tr></table></div>
 <p><strong>Comments</strong>: no changes.</p>
-<h4 id="3646-errorsjsp">3.6.4.6. <span style="color: #4f81bd"><strong>errors.jsp</strong></span></h4>
+<h4 id="3646-errorsjsp">3.6.4.6. <span style="color: #4f81bd">errors.jsp</span></h4>
 <p>This view is displayed in case of errors:</p>
 <p><img src="images/10000000000001DB000000AB5E4BC7CF.png" style="width:12.564cm;height:4.523cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/10000000000001DB000000AB5E4BC7CF.png" /></p>
 <p>It is displayed following any request that results in an error, except for the purchase action with an incorrect quantity, which is handled by the [INFOS] view. The elements of the controller request are as follows:</p>
@@ -7637,7 +7637,7 @@
 <a id="__codelineno-175-4" name="__codelineno-175-4" href="#__codelineno-175-4"></a>            &lt;forward name=&quot;displayEmptyCart&quot; path=&quot;/views/emptyCart.jsp&quot;/&gt;
 <a id="__codelineno-175-5" name="__codelineno-175-5" href="#__codelineno-175-5"></a>        &lt;/action&gt;
 </code></pre></div>
-<h4 id="3666-checkoutdo">3.6.6.6. <span style="color: #4f81bd"><strong>checkout.do</strong></span></h4>
+<h4 id="3666-checkoutdo">3.6.6.6. <span style="color: #4f81bd">checkout.do</span></h4>
 <p>This action removes an item from the shopping cart:</p>
 <table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top;"><img src="images/10000000000001FC0000012CFFBA5546.png" style="display:inline-block; margin:4px;width:8.802cm;height:5.198cm;" class="odt-zoomable" data-zoom-src="images/10000000000001FC0000012CFFBA5546.png" /></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top;"><img src="images/100000000000022E000000DEAF47D9A4.png" style="display:inline-block; margin:4px;width:8.802cm;height:3.501cm;" class="odt-zoomable" data-zoom-src="images/100000000000022E000000DEAF47D9A4.png" /></td></tr></table>
 
