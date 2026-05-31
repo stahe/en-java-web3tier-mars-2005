@@ -57,6 +57,8 @@
     
       <link rel="stylesheet" href="stylesheets/focus.css">
     
+      <link rel="stylesheet" href="stylesheets/bidi.css">
+    
     <script>__md_scope=new URL(".",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
     
       
@@ -364,7 +366,7 @@
   <span class="md-ellipsis">
     
   
-    3. Article 2 - Examples of three-tier web architectures
+    3. Article 2 - Examples of Three-Tier Web Architectures
   
 
     
@@ -459,17 +461,17 @@
 
 
 <h1 id="4-conclusion">4. <span style="color: #365f91">Conclusion</span></h1>
-<p>Let’s recap what we wanted to do. We wanted to build the following three-tier MVC web application:</p>
-<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top;"><img src="images/10000000000006F3000001EB3885D79F.png" width="680" height="188" style="display:inline-block; margin:4px;width:17.997cm;height:4.967cm;" class="odt-zoomable" data-zoom-src="images/10000000000006F3000001EB3885D79F.png" /></td></tr></table>
+<p>Let’s recap what we wanted to do. We wanted to build the following three-tier web application MVC:</p>
+<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><img src="images/10000000000006F3000001EB3885D79F.png" width="680" height="188" style="display:inline-block; margin:4px;width:17.997cm;height:4.967cm;" class="odt-zoomable" data-zoom-src="images/10000000000006F3000001EB3885D79F.png" /></td></tr></table>
 
 <ul>
   <li>The model was already in place. It was used identically by all three proposed solutions
   </li>
-  <li>because layer independence was strictly maintained, the [web] layer could be implemented in three different ways without affecting the model. We worked exclusively within the [web] layer.
+  <li>because the independence of the layers had been strictly adhered to, the [web] layer could be implemented in three different ways without affecting the model. We worked only within the [web] layer.
   </li>
-  <li>The solutions are similar. Whereas in the first solution we had a single servlet with one method per action to handle, in the other two solutions we also have a single servlet but stripped of the action-handling methods, with handling now handled by separate classes. The role of these classes was identical to that of the methods in the first solution.
+  <li>The solutions are similar. Whereas in the first solution we had a single servlet with one method per action to be processed, in the other two solutions we also have a single servlet but stripped of the action-processing methods, with processing now handled by separate classes. The role of these classes was identical to that of the methods in the first solution.
   </li>
-  <li>The use of [Spring] in this application allows us to choose the classes that implement the Java interfaces of the [domain] and [dao] layers. These implementation classes could be changed within a layer without any impact on the other layers. Only the Spring configuration file would need to be changed. Thus, the [DAO] layer, currently handled by the [sqlMap] tool, could be handled by the [Hibernate] tool. This would affect the [DAO] layer but would have no impact on the [Web] and [Domain] layers.
+  <li>The use of [Spring] in this application allows us to choose the classes that implement the Java interfaces of the [domain] and [dao] layers. These implementation classes could be changed in one layer without any impact on the other layers. Only the Spring configuration file would need to be changed. Thus, the [dao] layer, currently handled by the [sqlMap] tool, could be handled by the [Hibernate] tool. This would affect the [dao] layer but would have no impact on the [web] and [domain] layers.
   </li>
 </ul>
 
